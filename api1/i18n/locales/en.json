@@ -1,0 +1,15 @@
+{
+  "user": "User",
+  "name": "Name",
+  "username": "Username",
+  "email": "Email",
+  "street": "Street",
+  "city": "City",
+  "zipcode": "Zipcode",
+  "latitude": "Latitude",
+  "longitude": "Longitude",
+  "phone": "Phone",
+  "website": "Website",
+  "company": "Company",
+  "catchphrase": "Catch Phrase"
+}

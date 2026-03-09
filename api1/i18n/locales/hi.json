@@ -1,0 +1,15 @@
+{
+  "user": "उपयोगकर्ता",
+  "name": "नाम",
+  "username": "यूज़रनेम",
+  "email": "ईमेल",
+  "street": "सड़क",
+  "city": "शहर",
+  "zipcode": "पिन कोड",
+  "latitude": "अक्षांश",
+  "longitude": "देशांतर",
+  "phone": "फ़ोन",
+  "website": "वेबसाइट",
+  "company": "कंपनी",
+  "catchphrase": "स्लोगन"
+}
